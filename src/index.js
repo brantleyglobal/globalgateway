@@ -1020,3 +1020,17 @@ export default {
     }
   }
 };
+const CUSTODIAL_ACCOUNTS = {
+  purchase: "0xd9b4B6b36Ad0ad899f87e1e7a35c1B9575B95266",
+  invest: "0xEbd979e84709546eA865268Ef06c11F54d98dFca",
+  xchange: "0x886eF3a4251029DbfBBA03c879b1aDE76a6F48ce",
+  transfer: "0xD0848a1D123531757220403E15c15aBA2eC909d2",
+};
+
+
+
+
+
+
+methods.getCustodialAccounts = async () => CUSTODIAL_ACCOUNTS;
+
